@@ -1,0 +1,104 @@
+############### funções #################
+
+len()
+
+ex:
+
+sobrenomes = ["SILVA", "souza", "Tavares"]
+
+len(sobrenomes)
+
+resultado = 3 
+
+##########################################
+
+min(sobrenomes) menor numero em uma lista
+max(sobrenomes) maior numero em uma lista
+sum(sobrenomes) somar todos os números na lista
+
+##########################################
+
+list() transforma uma palavra em uma lista de letras
+
+ex
+
+cor = "Rosa"
+
+list(cor) = ['R','o','s','a']
+
+##########################################
+
+sobrenome.append('Santos') adiciona um item a lista obs: so e possivel adicionar um item por vez
+
+sobrenome.remove('Santos') remove um item da lista obs: so e possivel adicionar um item por vez
+
+
+###########################################
+
+zip()
+
+nomes = ['Alice', 'Bob', 'Charlie']
+idades = [25, 30, 35]
+combinado = zip(nomes, idades)
+print(list(combinado))
+# Saída: [('Alice', 25), ('Bob', 30), ('Charlie', 35)]
+
+###########################################
+
+replace()
+
+string_original = "O cachorro é legal, o cachorro é bonito."
+nova_string = string_original.replace("cachorro", "gato", 1)  Você pode especificar o número máximo de substituições a serem feitas. O valor padrão é -1, que significa substituir todas as ocorrências. 
+print(nova_string)
+
+# Saída: O gato é legal, o cachorro é bonito.
+
+############################################
+
+sorted()retorna uma nova lista
+
+.sort()modifica a lista original no local
+
+ Lista original
+numeros = [3, 1, 4, 1, 5, 9, 2]
+
+# Ordenar em ordem crescente (retorna uma nova lista)
+numeros_ordenados = sorted(numeros)
+print(numeros_ordenados)
+# Saída: [1, 1, 2, 3, 4, 5, 9]
+
+# Ordenar em ordem decrescente
+numeros_decrescentes = sorted(numeros, reverse=True)
+print(numeros_decrescentes)
+# Saída: [9, 5, 4, 3, 2, 1, 1]
+
+#############################################
+
+split() divide uma string em uma lista de substrings, usando um delimitador especificado como ponto de divisão
+
+# Exemplo básico com o delimitador padrão (espaço)
+texto = "Olá mundo Python"
+partes = texto.split()
+print(partes)
+# Saída: ['Olá', 'mundo', 'Python']
+
+# Exemplo com um delimitador personalizado (vírgula)
+texto_csv = "maçã,banana,laranja"
+partes_csv = texto_csv.split(',')
+print(partes_csv)
+# Saída: ['maçã', 'banana', 'laranja']
+
+# Exemplo usando o parâmetro maxsplit
+texto_longo = "1-2-3-4-5"
+partes_limitadas = texto_longo.split('-', 2) # Divide no máximo 2 vezes
+print(partes_limitadas)
+# Saída: ['1', '2', '3-4-5']
+
+#############################################
+
+strip() é um método de string que remove caracteres indesejados das extremidades (início e fim) de uma string
+
+texto_com_espacos = "   Olá, mundo!   "
+texto_limpo = texto_com_espacos.strip()
+print(f"'{texto_limpo}'")
+# Saída: 'Olá, mundo!'

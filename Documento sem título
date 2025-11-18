@@ -1,0 +1,28 @@
+MODULO 1///////////////
+
+Python com estrutura de dados
+
+Criando ambiente virtual/////
+
+caso nao tenha instalado use (pip install virtualenv)
+
+para criar o ambiente virtual use (python3 -m venv venv)
+
+para ativar use (source venv/bin/activate)
+
+
+MODULO 2////////////////
+
+Dados Estruturados
+
+Primitivos (Caracterizam-se por serem indivisíveis.
+
+Temos exemplos nos inteiros, nos tipos reais, caracteres e nos tipos booleanos;)
+
+Compostos(ou complexos) (São elementos que podem ser divididos em unidades menores.
+
+Isso significa que esse tipo de dado apresenta alguma forma de organização, estrutura; portanto, é chamado de dado estruturado, pois faz parte de uma estrutura de dados.)
+
+Nao primitivos (Dentre os principais tipos dessa categoria, temos: listas.)
+
+
